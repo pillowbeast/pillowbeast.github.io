@@ -1,0 +1,16 @@
+---
+description: Reuse a live Hugo server; never start Hugo; skip visual verification if it is not running
+alwaysApply: true
+---
+
+# Hugo server and visual verification
+
+Do not start Hugo. Never run `hugo server`, `hugo serve`, or any other command that launches a local Hugo process.
+
+Before browser or visual verification:
+
+1. Check whether Hugo is already live, typically at `http://localhost:1313`. Use a request such as `curl -s -o /dev/null -w "%{http_code}" http://localhost:1313` or inspect existing terminal sessions. Do not start a server to find out.
+2. If it is live, use that running instance for verification.
+3. If it is not live, skip visual verification. Continue with other checks that do not need the server, and say that visual verification was skipped because Hugo was not running.
+
+Do not ask the user to start Hugo unless they already asked you to verify in the browser.
