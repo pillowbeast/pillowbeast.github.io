@@ -1,5 +1,5 @@
 title = "Yannik's Portfolio"
-languageCode = "en-us"
+locale = "en-us"
 theme = "hugo-pillow"
 baseURL = "https://pillowbeast.github.io/"
 
